@@ -1,0 +1,9 @@
+{
+  "name": "Monopoly GO Dice Hub",
+  "short_name": "GO Dice",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#103c36",
+  "background_color": "#edf5ef"
+}
